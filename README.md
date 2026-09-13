@@ -1,88 +1,60 @@
-Peter Feng
+<div align="center">
 
- **Computer Engineering Student | Embedded Systems | PCB design | Design and Verification**  
-Passionate about solving problems efficiently and building intelligent systems.  
+# Peter Feng
 
----
+**Computer Engineering @ University of Florida**
 
-## 🚀 Featured Projects
+RTL design · UVM verification · Embedded systems
 
+### → **[peterfee.github.io](https://peterfee.github.io/)** ←
 
-### Obstacles and Fall Detection Wearable 
-*A embedded wearable device with ultra sonic sensors and IMU actively monitor owner's activity and transfer data to family member's dashboard. *  
-<img src = "assets/IMG_3797_save_grandpa.jpg" width = "300" />
+*Full portfolio — write-ups, architecture diagrams, and a live WebGL demo*
 
-- Dual Ultra Sonic Sensor calibration for obstacles detection. 
-- Active Buzzer that alert when get too close. 
-- Tiny GY521 IMU that takes accurate data and reflect on dashboard.  
-- AI algorithm that dynamically accurately predict the falling sequence. 
-
-**Tech Stack:** C, python, frontend, backend, esp32. 
-📂 [View Repository](https://github.com/PETERFEE/SAVE_YOUR_GRANDPA)
+</div>
 
 ---
 
-### ⏰ VHDL Digital Alarm Clock (Basys3 FPGA)
-*A 24-hour digital alarm clock built with VHDL for the Digilent Basys3 Artix-7 FPGA board.*  
-<img src = "assets/Basys3_Alarm_CLK.jpg" width = "300" />
+I like the part of the stack where software stops being an abstraction — RTL, firmware,
+and the boards they run on. Most of what I build starts as a question about how something
+actually behaves under load, then turns into a testbench or a scope trace that answers it.
 
-- Large 7-segment display for time  
-- Simple slide-switch controls for setting time & alarm  
-- Flashing LED alarm indicator  
-- Reset and alarm silence functions  
-
-**Tech Stack:** VHDL, Vivado HLx, FPGA Design  
-📂 [View Repository](https://github.com/PETERFEE/Basys3-Alarm-Clock)
+I care about designs that are provably correct, not just ones that pass a smoke test.
 
 ---
 
-### 🧠 IPInvest — Decentralized IP Tokenization Platform
-*A blockchain-powered marketplace for intellectual property investments.*  
-<img src = "assets/IPinvest.png" width = "700" >
+## Selected work
 
-- **Fractional Ownership:** 1000 tokens per idea for micro-investments  
-- **AI Valuation Model:** Predicts IP value using Random Forest  
-- **RL Recommender:** Optimizes investment portfolios with PPO  
-- **Smart Contracts:** Built with CosmWasm for automated royalty distribution  
+| Project | What it is |
+|---|---|
+| **[AXI4-Stream Packet FIFO](https://peterfee.github.io/projects/packet-fifo-uvm/)** | Store-and-forward RTL with a UVM environment that predicts every dropped frame exactly. 5/5 injected bugs caught by mutation testing. |
+| **[RTOS Monitoring Node](https://peterfee.github.io/projects/rtos-environmental-monitoring-node/)** | Five-task FreeRTOS firmware on STM32F103 streaming telemetry to an MQTT gateway. 93+ host-side unit tests. |
+| **[AutoCar SLAM](https://peterfee.github.io/projects/autocar-slam/)** | A robot car that maps a room while it drives. ROS 2, RPLIDAR, live Foxglove visualisation. |
+| **[DE10-Nano OpenCL](https://peterfee.github.io/projects/de10-nano-opencl-fpga-acceleration/)** | ARM-to-FPGA acceleration on Cyclone V — BSP, MMD layer, driver, and host application. |
+| **[APB UART Verification](https://peterfee.github.io/projects/apb-uart-uvm-verification/)** | Two-agent UVM environment closing 100% functional coverage on a 16550-compatible core. |
+| **[The Beauty and Math](https://peterfee.github.io/projects/the-beauty-and-math/)** | A parametric heart drawn from 2,500 particles of whatever you type. Runs in the browser. |
 
-**Tech Stack:** Python (Flask, ML), Rust (CosmWasm), SQLite, Andromeda Blockchain  
-📂 [View Repository](https://github.com/PETERFEE/Hackthon_BlockChain)
+<div align="center">
 
----
-### 🎮 ML Game Trainer
-*A multi-game machine learning training platform with AI agents.*  
-![ML Game Trainer Screenshot](assets/MLTrainer_5s_demo.gif)
+**[See all projects →](https://peterfee.github.io/#gallery)**
 
-- **Games Included:** Snake, Pong, Flappy Bird, Tetris, Galaga, Dino Run, Pacman  
-- **AI Training:** Deep Q-Learning with Linear & CNN models  
-- **Features:**  
-  - Real-time training visualization with `matplotlib`  
-  - Adjustable training speed  
-  - Model persistence (`.pth` saving/loading)  
-  - Tkinter-based game selection UI  
-
-**Tech Stack:** Python, Pygame, PyTorch, Tkinter, Matplotlib  
-📂 [View Repository](https://github.com/PETERFEE/ML_Game_Trainer)
+</div>
 
 ---
 
-### 💣 Minesweeper (C++ & SFML)
-*A fully-featured Minesweeper game with a leaderboard and configurable board sizes.*  
-![Minesweeper Screenshot](images/minesweeper.png)
+## Toolchain
 
-- Welcome screen with player name input  
-- Adjustable board & mine count via `config.cfg`  
-- Debug mode & pause/play functionality  
-- Leaderboard for top 5 fastest times  
-
-**Tech Stack:** C++, SFML  
-📂 [View Repository](https://github.com/PETERFEE/Sweep-the-Mines)
-
-## 📬 Contact
-Phone Number : (469)826-2067
-📧 Email: [fenghon000@gmail.com](mailto:fenghon000@gmail.com)  
-💼 LinkedIn: [peterfeng718](https://www.linkedin.com/in/peterfeng718/)  
+**HDL & verification** SystemVerilog · UVM 1.2 · VHDL · SVA · functional coverage
+**Simulators & EDA** Questa · Vivado XSim · VCS · Verilator · Quartus Prime · LTspice
+**Embedded** C/C++ · FreeRTOS · STM32 HAL · Pico SDK · ESP32 · CMake
+**Protocols** AXI4-Stream · APB · I²C · UART · SPI · ESP-NOW
+**Systems** Python · ROS 2 · Linux · Git · Altium
 
 ---
 
-> *Built with ❤️ to connect Machine Learning and hardware in real-world solutions.*
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-peterfee.github.io-8b5cf6?style=for-the-badge)](https://peterfee.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-peterfeng718-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peterfeng718)
+[![Email](https://img.shields.io/badge/Email-fenghon000@gmail.com-06b6d4?style=for-the-badge)](mailto:fenghon000@gmail.com)
+
+</div>
