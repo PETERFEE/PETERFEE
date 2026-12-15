@@ -4,7 +4,7 @@
 
 **Computer Engineering @ University of Florida**
 
-RTL design · UVM verification · Embedded systems
+Embedded systems & Robotic & RTL design 
 
 ### → **[peterfee.github.io](https://peterfee.github.io/)** ←
 
@@ -40,14 +40,6 @@ I care about designs that are provably correct, not just ones that pass a smoke 
 </div>
 
 ---
-
-## Toolchain
-
-**HDL & verification** SystemVerilog · UVM 1.2 · VHDL · SVA · functional coverage
-**Simulators & EDA** Questa · Vivado XSim · VCS · Verilator · Quartus Prime · LTspice
-**Embedded** C/C++ · FreeRTOS · STM32 HAL · Pico SDK · ESP32 · CMake
-**Protocols** AXI4-Stream · APB · I²C · UART · SPI · ESP-NOW
-**Systems** Python · ROS 2 · Linux · Git · Altium
 
 ---
 
